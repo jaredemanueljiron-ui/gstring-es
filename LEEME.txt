@@ -1,0 +1,41 @@
+G-senjou no Maou - The Devil on G-String
+Parche de traduccion al espanol (proyecto GString-ES)
+Version 1.0.0 - 25/12/2026
+
+Parche fan no oficial y gratuito. NO incluye el juego: necesitas una copia legitima.
+Traduccion completa (historia, escenas para adultos, extras, menus y textos del sistema).
+El borrador se elaboro con ayuda de herramientas de IA y se reviso y edito despues; no es una traduccion humana profesional.
+
+REQUISITOS
+- The Devil on G-String para PC en Steam (version inglesa; motor KiriKiri 2).
+- Carpeta del juego con data.xp3 y patch.xp3.
+- Para el contenido 18+ y las escenas H: DLC 18+ instalado (patch2.xp3).
+- Solo para la version de PC en ingles. No usar en la version japonesa ni en ports Android/consolas.
+
+INSTALACION
+1. Cierra el juego.
+2. Haz una copia de seguridad de la carpeta savedata.
+3. Abre la carpeta del juego (Steam: Biblioteca > clic derecho > Administrar > Explorar archivos locales).
+4. Copia patch3.xp3 y patch4.xp3 en esa carpeta, junto a data.xp3 y patch.xp3.
+5. Inicia g_senjou_no_maou.exe. El texto y los menus deben aparecer en espanol.
+
+No borres data.xp3, patch.xp3 ni patch2.xp3. Si ya tenias patch3.xp3 o patch4.xp3 de otro parche, guarda una copia antes de reemplazarlos.
+
+DESINSTALACION
+1. Cierra el juego.
+2. Borra patch3.xp3 y patch4.xp3 de la carpeta del juego y restaura lo que hubieras reemplazado.
+3. Restaura tu copia de savedata si tienes problemas con partidas antiguas.
+
+ARCHIVOS
+- patch3.xp3: guiones traducidos, fuentes, textos del sistema e imagenes de interfaz.
+- patch4.xp3: correccion de una imagen de interfaz; instalar junto a patch3.xp3.
+- README.md: instrucciones completas, creditos y condiciones de uso.
+- SHA256SUMS.txt: hashes SHA-256 de patch3.xp3 y patch4.xp3.
+
+Verificacion en PowerShell (dentro de la carpeta del juego):
+  Get-FileHash patch3.xp3, patch4.xp3 -Algorithm SHA256
+
+CREDITOS
+Obra original: G-senjou no Maou / The Devil on G-String, desarrollada por AKABEiSOFT2. Edicion inglesa de Sekai Project y sus licenciantes. Todos los derechos pertenecen a sus titulares.
+Traduccion y parche: proyecto GString-ES. Proyecto de fans sin animo de lucro, sin afiliacion ni respaldo de los titulares de derechos.
+No vendas el parche ni lo distribuyas junto con el juego completo. No lo presentes como localizacion oficial.
